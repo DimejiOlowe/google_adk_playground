@@ -1,8 +1,6 @@
-# My receipt scanner agent
-Using google adk workflows, I've created an agent to scan receipts and load the data into duckdb. What I found most interesting is how I can incorporate Human In The Loop(HITL) and direct the process flows based on the response from the user.
+# My google adk playground
+This is a playground repo, where I will be testing out my understanding of adk.
 
-## How to run
-In your cli, navigate to the parent folder, receipt_extractor. I used UV so from that folder run the following command:
-```
-UV run adk web receipt_extractor_adk2_0
-```
+## Projects
+1. Receipt Scanner Agent: An agent to scan receipts and store the data in a local duckdb instance.
+
